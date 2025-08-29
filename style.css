@@ -5,6 +5,7 @@ body {
   color: white;
   font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
     "Lucida Sans", Arial, sans-serif;
+  font-weight: bold;
   font-size: 60px;
 }
 
@@ -15,4 +16,21 @@ h1 {
 
 #message-el {
   font-size: 24px;
+  font-style: italic;
+}
+
+button {
+  color: #016f32;
+  font-weight: bold;
+  font-size: 24px;
+  border-radius: 12px;
+  width: 200px;
+  background-color: #dbb42c;
+  padding: 10px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  cursor: pointer;
+  box-shadow: black 0px 5px 15px;
 }
