@@ -9,6 +9,8 @@ let sumEl = document.getElementById("sum-el");
 let cardsEl = document.getElementById("cards-el");
 
 function startGame() {
+  cardsEl.textContent = "Cards: " + firstCard + " " + secondCard;
+  sumEl.textContent = "Sum: " + sum;
   if (sum < 21) {
     message = "Do you want to draw a new card?";
   } else if (sum === 21) {
@@ -19,6 +21,6 @@ function startGame() {
     isAlive = false;
   }
   messageEl.textContent = message;
-  cardsEl.textContent = "Cards: " + firstCard + " " + secondCard;
-  sumEl.textContent = "Sum: " + sum;
 }
+
+function newCard() {}

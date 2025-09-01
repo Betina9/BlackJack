@@ -33,4 +33,7 @@ button {
   margin: 20px auto;
   cursor: pointer;
   box-shadow: black 0px 5px 15px;
+  display: flex;
+  justify-content: center;
+  margin: 5px auto;
 }
